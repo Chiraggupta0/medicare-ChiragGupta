@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+backend/target/
+backend/.mvn/
+*.jar
+*.war
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
