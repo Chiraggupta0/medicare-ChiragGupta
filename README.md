@@ -27,6 +27,15 @@ A full-stack, role-based Hospital & Pharmacy Management System built with **Reac
 
 ---
 
+## Screenshot
+<img width="1711" height="937" alt="Screenshot 2026-12-08 235907" src="https://github.com/user-attachments/assets/f39a9fbb-be2c-44a7-9a35-3fbd8ff3887d" />
+<img width="1897" height="871" alt="Screenshot 2026-12-09 001302" src="https://github.com/user-attachments/assets/de633d71-3fce-437c-93c5-8b398a1eb827" />
+<img width="1897" height="862" alt="Screenshot 2026-12-09 001332" src="https://github.com/user-attachments/assets/8ee17b20-3247-4ca2-b61b-0f195f9037b3" />
+<img width="1902" height="872" alt="Screenshot 2026-12-09 001352" src="https://github.com/user-attachments/assets/63c82720-6bb8-4a60-82c9-e3115a35946c" />
+<img width="1892" height="866" alt="Screenshot 2026-12-09 001409" src="https://github.com/user-attachments/assets/7cce8630-ad60-4f14-86ec-141d37f10a70" />
+<img width="1917" height="866" alt="Screenshot 2026-12-09 001443" src="https://github.com/user-attachments/assets/b4e44c86-60e1-49e8-8a90-bfb31171e923" />
+
+
 ## Folder Structure
 
 ```text
